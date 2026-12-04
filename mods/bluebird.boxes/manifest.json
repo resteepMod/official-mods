@@ -1,6 +1,6 @@
 {
   "name": "ReSteep_Boxes",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "",
   "description": "A wireframe of the space each gear slot can use. Start here before modelling your own gear.",
   "dependencies": []

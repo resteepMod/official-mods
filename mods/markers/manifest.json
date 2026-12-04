@@ -1,6 +1,6 @@
 {
   "name": "Markers",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Places rings around you, the first one showing your speed. Useful for testing the free camera.",
   "dependencies": []

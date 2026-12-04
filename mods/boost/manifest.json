@@ -1,6 +1,6 @@
 {
   "name": "Boost",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Hold F7 to fly where the camera looks. PageUp and PageDown change the speed.",
   "dependencies": []

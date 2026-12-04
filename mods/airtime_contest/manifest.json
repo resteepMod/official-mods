@@ -1,6 +1,6 @@
 {
   "name": "Airtime_Contest",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Rewards your longest air time. Land after at least a second in the air to post it to the leaderboard.",
   "dependencies": []

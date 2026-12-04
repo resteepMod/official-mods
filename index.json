@@ -5,7 +5,7 @@
    "id": "airtime_contest",
    "name": "Airtime_Contest",
    "title": "Air-time contest",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Rewards your longest air time. Land after at least a second in the air to post it to the leaderboard.",
    "author": "ReSteep",
    "full_name": "ReSteep-Airtime_Contest",
@@ -17,8 +17,8 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/airtime_contest-1.0.1.resteep",
-   "sha256": "b12a9d85dbf410522356cf492ac7a9531f5f10f29a1bd59686416db2eb167fd2",
+   "file": "packages/airtime_contest-1.0.2.resteep",
+   "sha256": "ac8e87000c43811888bbf650dc392ee134522127d7a5d5a62da1aab21c062a54",
    "size": 22189,
    "icon": "icons/airtime_contest.png",
    "downloads": []
@@ -27,7 +27,7 @@
    "id": "boost",
    "name": "Boost",
    "title": "Boost",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Hold F7 to fly where the camera looks. PageUp and PageDown change the speed.",
    "author": "ReSteep",
    "full_name": "ReSteep-Boost",
@@ -39,8 +39,8 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/boost-1.0.1.resteep",
-   "sha256": "9f2c8f2e0b7bd204439147f4ce0c32e7830b816af1ea3440c581a2f8440bc1d2",
+   "file": "packages/boost-1.0.2.resteep",
+   "sha256": "0454c5a10f777891e2d5487d9afd3432c2fff0a7183d9066ac7d8b243fac528f",
    "size": 20119,
    "icon": "icons/boost.png",
    "downloads": []
@@ -49,7 +49,7 @@
    "id": "butter",
    "name": "Butter",
    "title": "Butter",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "description": "Nose and tail butters. Hold RB and push the left stick forward or back.",
    "author": "ReSteep",
    "full_name": "ReSteep-Butter",
@@ -62,9 +62,9 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/butter-0.1.0.resteep",
-   "sha256": "6ed9069c1b043d2384814765975681fd8df3d7f5b21c0f853f299cb1dd5df1e7",
-   "size": 20892,
+   "file": "packages/butter-0.1.1.resteep",
+   "sha256": "e3626b70ec8e748d9e4b9461f4fac59a127bbf450507e5e14e9e6f7d582735ed",
+   "size": 20893,
    "icon": "icons/butter.png",
    "downloads": []
   },
@@ -72,7 +72,7 @@
    "id": "camera_fx",
    "name": "Camera_Fx",
    "title": "Camera effects",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Press F6 to cycle through wide angle, zoom, dutch angle, crane and orbit shots.",
    "author": "ReSteep",
    "full_name": "ReSteep-Camera_Fx",
@@ -84,9 +84,9 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/camera_fx-1.0.1.resteep",
-   "sha256": "e7612c6c91036d15516a2aacaafd373bec94e8332dfbb2c4d5d85cdbe5d15555",
-   "size": 18799,
+   "file": "packages/camera_fx-1.0.2.resteep",
+   "sha256": "8befde2e204489f52020852d21fc7c93adbdcbe30a469e600fb08957ae6cfe08",
+   "size": 18800,
    "icon": "icons/camera_fx.png",
    "downloads": []
   },
@@ -94,7 +94,7 @@
    "id": "challenge-example",
    "name": "Challenge_Example",
    "title": "Challenge Example",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Adds a short test race in the Alps and an optional jump challenge. A template for your own challenges.",
    "author": "ReSteep",
    "full_name": "ReSteep-Challenge_Example",
@@ -109,8 +109,8 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/challenge-example-1.0.1.resteep",
-   "sha256": "69546e7ba32139d66f2ea6d90f58484c4e1e908ccff5fcfb17aa4cb93f3dbd5e",
+   "file": "packages/challenge-example-1.0.2.resteep",
+   "sha256": "7af198573552077eeec3fb5947aa50cf0c33762b9cf30eeb7698e18394a02c2c",
    "size": 244370,
    "icon": "icons/challenge-example.png",
    "downloads": []
@@ -119,7 +119,7 @@
    "id": "checkpoint_race",
    "name": "Checkpoint_Race",
    "title": "Checkpoint race",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Build a course where you ride, then race it and compare times online.",
    "author": "ReSteep",
    "full_name": "ReSteep-Checkpoint_Race",
@@ -131,9 +131,9 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/checkpoint_race-1.0.1.resteep",
-   "sha256": "0525dbcb83032b93cca481a1ea3525c397143d9e70f3c3d90b5fa56edc76ca85",
-   "size": 17392,
+   "file": "packages/checkpoint_race-1.0.2.resteep",
+   "sha256": "b5781d758ea5c3ebff2492756e6d24457bde0e7ddcc5a87fa1bdb5a5f7951e19",
+   "size": 17393,
    "icon": "icons/checkpoint_race.png",
    "downloads": []
   },
@@ -141,7 +141,7 @@
    "id": "crash_log",
    "name": "Crash_Log",
    "title": "Crash log",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Counts your crashes per sport and shows the latest one in the top left.",
    "author": "ReSteep",
    "full_name": "ReSteep-Crash_Log",
@@ -155,8 +155,8 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/crash_log-1.0.1.resteep",
-   "sha256": "cc997648dc3ef4abc8ce4cca35df69e607a5f2a9c90629983d06aa739037f32a",
+   "file": "packages/crash_log-1.0.2.resteep",
+   "sha256": "177e50f6b6af064b052ca239c6908c684f866eb6a997290b2341698faf191b69",
    "size": 24273,
    "icon": "icons/crash_log.png",
    "downloads": []
@@ -165,7 +165,7 @@
    "id": "devtools",
    "name": "Devtools",
    "title": "Dev tools for mod authors",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Press F9 to print your position, velocity and air state. Ctrl+F9 keeps it on screen.",
    "author": "ReSteep",
    "full_name": "ReSteep-Devtools",
@@ -179,8 +179,8 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/devtools-1.0.1.resteep",
-   "sha256": "761cd89f13012608f0f28a266f1a3ac8a252249f9d0fe3d16366a7398262e3fc",
+   "file": "packages/devtools-1.0.2.resteep",
+   "sha256": "45540bea54e68c98161d4d3e4a5040572c666d2ae356d70940ad66263c93fdcd",
    "size": 18149,
    "icon": "icons/devtools.png",
    "downloads": []
@@ -189,7 +189,7 @@
    "id": "domino_playground",
    "name": "Domino_Playground",
    "title": "Domino playground",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "A Domino script in the Alps that drops you from the sky a few seconds after the start.",
    "author": "ReSteep",
    "full_name": "ReSteep-Domino_Playground",
@@ -200,9 +200,9 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/domino_playground-0.1.1.resteep",
-   "sha256": "ff2e75addfb21fd864aa57ca0793b09b3ec6b4bf3f2a3ffac7f68396b28ec953",
-   "size": 20227,
+   "file": "packages/domino_playground-0.1.2.resteep",
+   "sha256": "0238a38d7c9d246ed3d959fc3614cc80e01009ef45ed8dcea01bf0e23441f103",
+   "size": 20228,
    "icon": "icons/domino_playground.png",
    "downloads": []
   },
@@ -210,7 +210,7 @@
    "id": "domino_showcase",
    "name": "Domino_Showcase",
    "title": "Domino showcase",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "Everything a Domino script can do, one key each, next to the Alps tutorial start.",
    "author": "ReSteep",
    "full_name": "ReSteep-Domino_Showcase",
@@ -222,9 +222,9 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/domino_showcase-0.1.1.resteep",
-   "sha256": "f051d730312bc39f8850162130304198e9419b62bae13a0c7bc86504eba98f83",
-   "size": 20029,
+   "file": "packages/domino_showcase-0.1.2.resteep",
+   "sha256": "f02f878216c264a402fa704ae594205d532f2f6170876684f748b44adf78c1a6",
+   "size": 20030,
    "icon": "icons/domino_showcase.png",
    "downloads": []
   },
@@ -232,7 +232,7 @@
    "id": "event_notify",
    "name": "Event_Notify",
    "title": "Event notifications",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Pops up a notification for every game event. Handy for mod developers.",
    "author": "ReSteep",
    "full_name": "ReSteep-Event_Notify",
@@ -246,8 +246,8 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/event_notify-1.0.1.resteep",
-   "sha256": "afeb2731850fb71cab94558262bea51071031cbdc704184946820d345da91740",
+   "file": "packages/event_notify-1.0.2.resteep",
+   "sha256": "ec880e1d15d51fed5023334fd770786292c9aa8c03473889ce9200c74a092f4d",
    "size": 18395,
    "icon": "icons/event_notify.png",
    "downloads": []
@@ -256,7 +256,7 @@
    "id": "example-animation",
    "name": "Example_Animation",
    "title": "Example: Animations",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Swaps and speeds up the grab animations. A template for custom animations.",
    "author": "ReSteep",
    "full_name": "ReSteep-Example_Animation",
@@ -270,8 +270,8 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/example-animation-1.0.1.resteep",
-   "sha256": "be8d2adb65cd5de1f9fcab65a428338cfbe762750c24653fd250c74812aa9b11",
+   "file": "packages/example-animation-1.0.2.resteep",
+   "sha256": "7c784672572b835121a01ca0c146ae60adb32ede95c297671930ddba90b941b2",
    "size": 15198,
    "icon": "icons/example-animation.png",
    "downloads": []
@@ -280,7 +280,7 @@
    "id": "fpv_drone",
    "name": "FPV_Drone",
    "title": "FPV drone",
-   "version": "0.6.0",
+   "version": "0.6.1",
    "description": "Launch a drone and fly it first-person with gamepad or keyboard. Works in replays too.",
    "author": "ReSteep",
    "full_name": "ReSteep-FPV_Drone",
@@ -292,9 +292,9 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/fpv_drone-0.6.0.resteep",
-   "sha256": "22a3b9e4b31e880790de42299ac65e6a1f2366a0f1bdba56fc03d0bc4124571a",
-   "size": 141978,
+   "file": "packages/fpv_drone-0.6.1.resteep",
+   "sha256": "ca9d3195254baa0d53b7ba08082801526fe90f49c9a2756adec2df7c9facdd19",
+   "size": 141979,
    "icon": "icons/fpv_drone.png",
    "downloads": []
   },
@@ -302,7 +302,7 @@
    "id": "framestep",
    "name": "Framestep",
    "title": "Frame step",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "F10 freezes the world. Press . to advance one step, , for ten.",
    "author": "ReSteep",
    "full_name": "ReSteep-Framestep",
@@ -316,9 +316,9 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/framestep-1.0.1.resteep",
-   "sha256": "3f15e1767fc9896f117d24a54702aaccb98326598099416018377208ac78b806",
-   "size": 16731,
+   "file": "packages/framestep-1.0.2.resteep",
+   "sha256": "8840dd97e2e33d16d0f3cd115e2620016a482fdcd95dc52cb3012dba34dc5c13",
+   "size": 16732,
    "icon": "icons/framestep.png",
    "downloads": []
   },
@@ -326,7 +326,7 @@
    "id": "golden_hour",
    "name": "Golden_Hour",
    "title": "Golden hour",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Ctrl+G locks the light at sunset. Press it again to resume the clock.",
    "author": "ReSteep",
    "full_name": "ReSteep-Golden_Hour",
@@ -338,8 +338,8 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/golden_hour-1.0.1.resteep",
-   "sha256": "319aa5fa9eeb1500147f51ab6481f9836dae7b6a53113d0ef3228eb5345fdc76",
+   "file": "packages/golden_hour-1.0.2.resteep",
+   "sha256": "729718e43a33bf9bbbd8475a94738f4ce6c4457a2c61f4c338ac94f401470d12",
    "size": 18914,
    "icon": "icons/golden_hour.png",
    "downloads": []
@@ -348,7 +348,7 @@
    "id": "helicopter",
    "name": "Helicopter",
    "title": "Helicopter",
-   "version": "0.8.1",
+   "version": "0.8.2",
    "description": "Fly the rider like a helicopter. Includes a Red Bull helicopter in the Alps and a copy in Alaska.",
    "author": "ReSteep",
    "full_name": "ReSteep-Helicopter",
@@ -360,9 +360,9 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/helicopter-0.8.1.resteep",
-   "sha256": "ae9e4676d377788ed5f3a68d1777b232546ab2d92fc289d9cccae38f3cb5ea64",
-   "size": 1276259,
+   "file": "packages/helicopter-0.8.2.resteep",
+   "sha256": "259f23981cc70aa059671bf6ddcd9d51fd6c4337efebdfad77b4748d1d189cc6",
+   "size": 1276260,
    "icon": "icons/helicopter.png",
    "downloads": []
   },
@@ -370,7 +370,7 @@
    "id": "hello-config",
    "name": "Hello_Config",
    "title": "Hello Config",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "description": "A settings test for mod makers. Press F9 to see the strength you set.",
    "author": "ReSteep",
    "full_name": "ReSteep-Hello_Config",
@@ -383,8 +383,8 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/hello-config-1.0.2.resteep",
-   "sha256": "56303c2dfcf57815155825380380acc2160235ef9cd3870dd0004cfbd7129a5a",
+   "file": "packages/hello-config-1.0.3.resteep",
+   "sha256": "db680d351dafdc18691ae2f12bf3b34b8d0db012cb711656f60b961176ed98e1",
    "size": 19579,
    "icon": "icons/hello-config.png",
    "downloads": []
@@ -393,7 +393,7 @@
    "id": "bluebird.lua-hat-demo",
    "name": "Lua_Hat_Demo",
    "title": "Lua Hat Demo",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "A striped beanie with a pompom, built by a script from your chosen colours. A starting point for your own models and textures.",
    "author": "ReSteep",
    "full_name": "ReSteep-Lua_Hat_Demo",
@@ -408,9 +408,9 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/bluebird.lua-hat-demo-1.0.1.resteep",
-   "sha256": "7cfeb724bb5beec9bc41dd558b4478922c930af7c313c8dc5cefdf013587202a",
-   "size": 19357,
+   "file": "packages/bluebird.lua-hat-demo-1.0.2.resteep",
+   "sha256": "e6da3092b0a1193b39776dce2e2832cef048a15c71c93751f3038287aa38e63d",
+   "size": 19358,
    "icon": "icons/bluebird.lua-hat-demo.png",
    "downloads": []
   },
@@ -418,7 +418,7 @@
    "id": "markers",
    "name": "Markers",
    "title": "Markers",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Places rings around you, the first one showing your speed. Useful for testing the free camera.",
    "author": "ReSteep",
    "full_name": "ReSteep-Markers",
@@ -430,8 +430,8 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/markers-1.0.1.resteep",
-   "sha256": "0f69099fd3e14f7bffb395716f75be4883cd88b7a60b26bf6b42f74617c2a792",
+   "file": "packages/markers-1.0.2.resteep",
+   "sha256": "49207cd6ec260fc62027c80086c1f0f4e0649af8df07ffec3b30beb6468c4252",
    "size": 25170,
    "icon": "icons/markers.png",
    "downloads": []
@@ -440,7 +440,7 @@
    "id": "physics_playground",
    "name": "Physics_Playground",
    "title": "Physics playground",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "Change jump height, air drag, mass and snow grip while you ride.",
    "author": "ReSteep",
    "full_name": "ReSteep-Physics_Playground",
@@ -450,9 +450,9 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/physics_playground-0.1.1.resteep",
-   "sha256": "7e09fb5db5e775b2d9769064b2e10f7a2710bde811b1e3b09c14d6f3755c136b",
-   "size": 21649,
+   "file": "packages/physics_playground-0.1.2.resteep",
+   "sha256": "a6636d699c924990aa5d42f8009748ee71c521de85116e6a5beaa3e2dc35146d",
+   "size": 21650,
    "icon": "icons/physics_playground.png",
    "downloads": []
   },
@@ -460,7 +460,7 @@
    "id": "bluebird.boxes",
    "name": "ReSteep_Boxes",
    "title": "ReSteep Boxes",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "A wireframe of the space each gear slot can use. Start here before modelling your own gear.",
    "author": "ReSteep",
    "full_name": "ReSteep-ReSteep_Boxes",
@@ -474,8 +474,8 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/bluebird.boxes-1.0.1.resteep",
-   "sha256": "4455617bdff5f456ed11da21a372b73615d7a2c806fa6a138626ab6e41dd6e72",
+   "file": "packages/bluebird.boxes-1.0.2.resteep",
+   "sha256": "1a48bb0f8da15d5f7c65f697f469f3015d893c3f467232ca1d021d1a78e2983d",
    "size": 70496,
    "icon": "icons/bluebird.boxes.png",
    "downloads": []
@@ -484,7 +484,7 @@
    "id": "resteep_hill",
    "name": "ReSteep_Hill",
    "title": "ReSteep Hill",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "A smooth test hill for riding custom ground. Only one of the three ReSteep maps can be active at a time.",
    "author": "ReSteep",
    "full_name": "ReSteep-ReSteep_Hill",
@@ -494,9 +494,9 @@
     "map"
    ],
    "tags": [],
-   "file": "packages/resteep_hill-0.1.1.resteep",
-   "sha256": "055ce547aa38cf03b23f29905f705ae6e43705ca29aba83f426b45f7f32f0d2a",
-   "size": 404436,
+   "file": "packages/resteep_hill-0.1.2.resteep",
+   "sha256": "7001875b6c505177adf83c0ac3912d90aafaadc56dd3220c685e5ca9bd87de73",
+   "size": 404437,
    "icon": "icons/resteep_hill.png",
    "downloads": []
   },
@@ -504,7 +504,7 @@
    "id": "resteep_mountains",
    "name": "ReSteep_Mountains",
    "title": "ReSteep Mountains",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "A generated mountain range. Change the seed for a new one. Only one of the three ReSteep maps can be active at a time.",
    "author": "ReSteep",
    "full_name": "ReSteep-ReSteep_Mountains",
@@ -514,8 +514,8 @@
     "map"
    ],
    "tags": [],
-   "file": "packages/resteep_mountains-0.1.1.resteep",
-   "sha256": "0a37becbb20540d0446dcd8ad0929692ea348cf1aba1f1fc856922581c9e339d",
+   "file": "packages/resteep_mountains-0.1.2.resteep",
+   "sha256": "ca8a8fc45e322e9667600054f03c7db84fd9d65836956a3b4aff48038bdbb076",
    "size": 22056,
    "icon": "icons/resteep_mountains.png",
    "downloads": []
@@ -524,7 +524,7 @@
    "id": "resteep_park",
    "name": "ReSteep_Park",
    "title": "ReSteep Park",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "A small fourth massif next to the Alps, with huts and a jump. Only one of the three ReSteep maps can be active at a time.",
    "author": "ReSteep",
    "full_name": "ReSteep-ReSteep_Park",
@@ -534,8 +534,8 @@
     "map"
    ],
    "tags": [],
-   "file": "packages/resteep_park-0.1.1.resteep",
-   "sha256": "2014f8c994ec39bcca3c0ea6638ad2ef7559fdf27edda4389c586d0d11016ddf",
+   "file": "packages/resteep_park-0.1.2.resteep",
+   "sha256": "9b0a3901934747f7d9df6995a6518ced3746254721707bbc56928d9bd6a56752",
    "size": 19583,
    "icon": "icons/resteep_park.png",
    "downloads": []
@@ -544,7 +544,7 @@
    "id": "rider-colors",
    "name": "Rider_Colors",
    "title": "Rider Colors",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Recolors your backpack and pants. Changes need a game restart.",
    "author": "ReSteep",
    "full_name": "ReSteep-Rider_Colors",
@@ -555,8 +555,8 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/rider-colors-1.0.1.resteep",
-   "sha256": "e77d96b1ff07ba108c7952073eeed761a3cdd88c8481d81b7b2d69448a913328",
+   "file": "packages/rider-colors-1.0.2.resteep",
+   "sha256": "05e7e534a9a405a136e264427b0b85f18c780b8981dd30461b3d604706ce447f",
    "size": 98852,
    "icon": "icons/rider-colors.png",
    "downloads": []
@@ -565,7 +565,7 @@
    "id": "example_script",
    "name": "Example_Script",
    "title": "Script (example)",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "Runs a Domino script of its own. Its Lua can list, start and stop scripts.",
    "author": "ReSteep",
    "full_name": "ReSteep-Example_Script",
@@ -578,9 +578,9 @@
    "tags": [
     "developer"
    ],
-   "file": "packages/example_script-0.1.1.resteep",
-   "sha256": "d52d1b95f2a9b3d5dd6e84c3abf996b7347a9a68663fb2e6dad46e17ed5f57a7",
-   "size": 18837,
+   "file": "packages/example_script-0.1.2.resteep",
+   "sha256": "f4bfa3529bd18d6657f95c6328e06d0c72e1545314807e61592fa01fcb2a2a80",
+   "size": 18838,
    "icon": "icons/example_script.png",
    "downloads": []
   },
@@ -588,7 +588,7 @@
    "id": "speedometer",
    "name": "Speedometer",
    "title": "Speedometer",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "Your speed and air time in the bottom right.",
    "author": "ReSteep",
    "full_name": "ReSteep-Speedometer",
@@ -600,9 +600,9 @@
     "script"
    ],
    "tags": [],
-   "file": "packages/speedometer-1.0.1.resteep",
-   "sha256": "1e622505b1023360773680f5c588a11f7aa0dd3f16717a05d4d607fc321cec4e",
-   "size": 18312,
+   "file": "packages/speedometer-1.0.2.resteep",
+   "sha256": "74b5363ba4cc98770d71b81f52e23e2f9033c911a090d8bd94dc09689b4a73e9",
+   "size": 18315,
    "icon": "icons/speedometer.png",
    "downloads": []
   },
@@ -610,7 +610,7 @@
    "id": "gopro_stabilized",
    "name": "GoPro_Stabilized",
    "title": "Stabilized GoPro cam",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "Smooths the first-person GoPro cam and keeps the horizon level.",
    "author": "ReSteep",
    "full_name": "ReSteep-GoPro_Stabilized",
@@ -621,9 +621,9 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/gopro_stabilized-0.1.1.resteep",
-   "sha256": "55f84ba09d828694bb5acb63cfe8b5456206df4d43d4d0bf0e5440f92da8e449",
-   "size": 23476,
+   "file": "packages/gopro_stabilized-0.1.2.resteep",
+   "sha256": "83fce3a7845b4954ca30c84d080a2243b8d67e770a587605560b3a807138d0b5",
+   "size": 23477,
    "icon": "icons/gopro_stabilized.png",
    "downloads": []
   },
@@ -631,7 +631,7 @@
    "id": "world_editor",
    "name": "World_Editor",
    "title": "World editor",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "description": "Place, move, rotate, scale and delete objects with Blender-style keys. The server keeps your edits.",
    "author": "ReSteep",
    "full_name": "ReSteep-World_Editor",
@@ -645,9 +645,9 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/world_editor-0.2.0.resteep",
-   "sha256": "98a57c542a43c286cd39a46b2215cd92fc7f3c53e811d5b791ef23685f0f3424",
-   "size": 71766,
+   "file": "packages/world_editor-0.2.1.resteep",
+   "sha256": "cf702dfdf14063e9b3745195a0593ee7f74bbf326f68b799d739acc8deace855",
+   "size": 71767,
    "icon": "icons/world_editor.png",
    "downloads": []
   },
@@ -655,7 +655,7 @@
    "id": "yard_sale",
    "name": "Yard_Sale",
    "title": "Yard Sale",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "description": "Crash on purpose and score the wreck. Head hits, trees and rocks count extra.",
    "author": "ReSteep",
    "full_name": "ReSteep-Yard_Sale",
@@ -668,8 +668,8 @@
     "settings"
    ],
    "tags": [],
-   "file": "packages/yard_sale-0.2.0.resteep",
-   "sha256": "95ecf7bd310ef8b0396bc408652d6ab659c3b564c6028252ea8f007c0b13debe",
+   "file": "packages/yard_sale-0.2.1.resteep",
+   "sha256": "4279ab59cdb5dfdce22ecd3fc0cea78efc45ec95895f2b9d6f47fdc5cbe58baf",
    "size": 26392,
    "icon": "icons/yard_sale.png",
    "downloads": []

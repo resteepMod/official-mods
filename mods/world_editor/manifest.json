@@ -1,6 +1,6 @@
 {
   "name": "World_Editor",
-  "version_number": "0.2.0",
+  "version_number": "0.2.1",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Place, move, rotate, scale and delete objects with Blender-style keys. The server keeps your edits.",
   "dependencies": []

@@ -1,6 +1,6 @@
 {
   "name": "FPV_Drone",
-  "version_number": "0.6.0",
+  "version_number": "0.6.1",
   "website_url": "https://github.com/resteepMod/ReSteep",
   "description": "Launch a drone and fly it first-person with gamepad or keyboard. Works in replays too.",
   "dependencies": []

@@ -1,6 +1,6 @@
 {
   "name": "Butter",
-  "version_number": "0.1.0",
+  "version_number": "0.1.1",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Nose and tail butters. Hold RB and push the left stick forward or back.",
   "dependencies": []

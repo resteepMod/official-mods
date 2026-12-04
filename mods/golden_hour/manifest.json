@@ -1,6 +1,6 @@
 {
   "name": "Golden_Hour",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Ctrl+G locks the light at sunset. Press it again to resume the clock.",
   "dependencies": []

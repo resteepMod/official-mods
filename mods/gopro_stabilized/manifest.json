@@ -1,6 +1,6 @@
 {
   "name": "GoPro_Stabilized",
-  "version_number": "0.1.1",
+  "version_number": "0.1.2",
   "website_url": "https://github.com/resteepMod/ReSteep",
   "description": "Smooths the first-person GoPro cam and keeps the horizon level.",
   "dependencies": []

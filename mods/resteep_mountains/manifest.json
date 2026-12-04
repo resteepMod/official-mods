@@ -1,6 +1,6 @@
 {
   "name": "ReSteep_Mountains",
-  "version_number": "0.1.1",
+  "version_number": "0.1.2",
   "website_url": "https://github.com/resteepMod/ReSteep",
   "description": "A generated mountain range. Change the seed for a new one. Only one of the three ReSteep maps can be active at a time.",
   "dependencies": []

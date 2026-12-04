@@ -1,6 +1,6 @@
 {
   "name": "Example_Script",
-  "version_number": "0.1.1",
+  "version_number": "0.1.2",
   "website_url": "https://github.com/resteepMod/ReSteep",
   "description": "Runs a Domino script of its own. Its Lua can list, start and stop scripts.",
   "dependencies": []

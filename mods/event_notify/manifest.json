@@ -1,6 +1,6 @@
 {
   "name": "Event_Notify",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Pops up a notification for every game event. Handy for mod developers.",
   "dependencies": []

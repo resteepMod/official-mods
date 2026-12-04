@@ -1,6 +1,6 @@
 {
   "name": "Challenge_Example",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "",
   "description": "Adds a short test race in the Alps and an optional jump challenge. A template for your own challenges.",
   "dependencies": []

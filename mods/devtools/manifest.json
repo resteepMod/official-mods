@@ -1,6 +1,6 @@
 {
   "name": "Devtools",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/resteepMod/official-mods",
   "description": "Press F9 to print your position, velocity and air state. Ctrl+F9 keeps it on screen.",
   "dependencies": []

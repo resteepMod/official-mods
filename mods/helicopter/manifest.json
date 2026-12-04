@@ -1,6 +1,6 @@
 {
   "name": "Helicopter",
-  "version_number": "0.8.1",
+  "version_number": "0.8.2",
   "website_url": "https://github.com/resteepMod/ReSteep",
   "description": "Fly the rider like a helicopter. Includes a Red Bull helicopter in the Alps and a copy in Alaska.",
   "dependencies": []
