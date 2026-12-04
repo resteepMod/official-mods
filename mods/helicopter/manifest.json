@@ -2,6 +2,6 @@
   "name": "Helicopter",
   "version_number": "0.8.1",
   "website_url": "https://github.com/resteepMod/ReSteep",
-  "description": "Fly the rider like a helicopter, inside the Alps' own Red Bull helicopter; Alaska gets a copy of it (Japan with an experimental setting), built against your install at game start.",
+  "description": "Fly the rider like a helicopter. Includes a Red Bull helicopter in the Alps and a copy in Alaska.",
   "dependencies": []
 }

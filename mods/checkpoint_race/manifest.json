@@ -2,6 +2,6 @@
   "name": "Checkpoint_Race",
   "version_number": "1.0.1",
   "website_url": "https://github.com/resteepMod/official-mods",
-  "description": "Build a course where you ride, race it, compare times on the server.",
+  "description": "Build a course where you ride, then race it and compare times online.",
   "dependencies": []
 }

@@ -2,6 +2,6 @@
   "name": "Hello_Config",
   "version_number": "1.0.2",
   "website_url": "",
-  "description": "Settings test for scripts: press F9 in the game to see the strength you set. Changing a setting writes a line to the console (config_change).",
+  "description": "A settings test for mod makers. Press F9 to see the strength you set.",
   "dependencies": []
 }

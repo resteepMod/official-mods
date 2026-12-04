@@ -2,6 +2,6 @@
   "name": "Devtools",
   "version_number": "1.0.1",
   "website_url": "https://github.com/resteepMod/official-mods",
-  "description": "F9 writes where you are (position, velocity, air) and the world state to the MODS console and shows it for a moment; hold Ctrl+F9 to keep it on screen.",
+  "description": "Press F9 to print your position, velocity and air state. Ctrl+F9 keeps it on screen.",
   "dependencies": []
 }

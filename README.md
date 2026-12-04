@@ -11,9 +11,10 @@ checks each download against the SHA-256 in `index.json` and then as it checks a
 ```
 mods/<id>/          a mod's source, in the .resteep layout (manifest.json, resteep.json, README.md, main.lua, assets/...)
 packages/           the packed mods, <id>-<version>.resteep (generated)
-icons/<id>.png      each package's picture (generated)
+icons/<id>.png      each package's picture (copied from the mod's icon.png by the index)
 index.json          what the launcher reads: id, version, description, kinds, dependencies, file, sha256, size (generated)
-tools/              authors' generators that are not part of a package (e.g. tools/resteep_hill/make_hill.py)
+tools/              authors' generators that are not part of a package (e.g. tools/resteep_hill/make_hill.py);
+                    tools/icons/make_icons.py draws every mod's icon.png
 ```
 
 **Examples** to learn from (script mods: `main.lua`; content: `resteep.json`): Speedometer, Air-time contest, Camera
@@ -46,6 +47,8 @@ The docs for writing mods are in ReSteep's repository: `MODDING.md` and `docs/mo
 
    It packs every folder under `mods/` (the same files give the same bytes, so unchanged mods keep their file),
    removes packages no folder makes any more and refuses mods with code in them.
+   A new mod gets an icon in the shared style: add its line to `tools/icons/make_icons.py` (category colour, a line
+   symbol, one light detail) and run `uv run --with resvg-py python tools/icons/make_icons.py <id>` before step 2.
 3. Commit the mod, `packages/`, `icons/` and `index.json` together. The launcher reads `index.json` from `main`.
 
 **Tools for mod makers** (log viewers, frame stepping, examples) carry `"tags": ["developer"]` in their

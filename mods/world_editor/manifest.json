@@ -2,6 +2,6 @@
   "name": "World_Editor",
   "version_number": "0.2.0",
   "website_url": "https://github.com/resteepMod/official-mods",
-  "description": "Add, move, turn, scale and remove objects in the world from the MODS page or a free camera with Blender's keys; the server keeps the edits, they show at once.",
+  "description": "Place, move, rotate, scale and delete objects with Blender-style keys. The server keeps your edits.",
   "dependencies": []
 }

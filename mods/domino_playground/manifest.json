@@ -2,6 +2,6 @@
   "name": "Domino_Playground",
   "version_number": "0.1.1",
   "website_url": "https://github.com/resteepMod/ReSteep",
-  "description": "A Domino script of its own in the Alps: a few seconds after it starts it drops you from the sky.",
+  "description": "A Domino script in the Alps that drops you from the sky a few seconds after the start.",
   "dependencies": []
 }

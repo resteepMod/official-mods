@@ -2,6 +2,6 @@
   "name": "Speedometer",
   "version_number": "1.0.1",
   "website_url": "https://github.com/resteepMod/official-mods",
-  "description": "Speed and air time in the bottom right corner. The smallest useful mod.",
+  "description": "Your speed and air time in the bottom right.",
   "dependencies": []
 }

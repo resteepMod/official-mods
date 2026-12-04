@@ -2,6 +2,6 @@
   "name": "Airtime_Contest",
   "version_number": "1.0.1",
   "website_url": "https://github.com/resteepMod/official-mods",
-  "description": "Every landing after at least one second in the air counts; the longest goes to the server's board \"longest_air\" (higher is better) and the top 3 show for a few seconds.",
+  "description": "Rewards your longest air time. Land after at least a second in the air to post it to the leaderboard.",
   "dependencies": []
 }

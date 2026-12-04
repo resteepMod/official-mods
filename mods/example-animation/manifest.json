@@ -2,6 +2,6 @@
   "name": "Example_Animation",
   "version_number": "1.0.1",
   "website_url": "",
-  "description": "Grabs swapped and sped up: an example of content.animations (docs/modding/animations.md).",
+  "description": "Swaps and speeds up the grab animations. A template for custom animations.",
   "dependencies": []
 }
