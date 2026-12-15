@@ -4,5 +4,9 @@
   "title": "Speedometer",
   "author": "ReSteep",
   "license": "AGPL-3.0",
-  "resteep": "0.1"
+  "resteep": "0.1",
+  "script": "main.lua",
+  "content": {
+    "atoms": {"text": 3, "panel": 1, "bar": 1}
+  }
 }
