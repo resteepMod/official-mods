@@ -588,8 +588,8 @@
    "id": "speedometer",
    "name": "Speedometer",
    "title": "Speedometer",
-   "version": "1.0.2",
-   "description": "Your speed and air time in the bottom right.",
+   "version": "2.0.0",
+   "description": "Your speed, a speed bar and air time in the game's own HUD style, set up in ESC -> OPTIONS.",
    "author": "ReSteep",
    "full_name": "ReSteep-Speedometer",
    "website_url": "https://github.com/resteepMod/official-mods",
@@ -597,12 +597,13 @@
     "ReSteep-ReSteep-0.1.0"
    ],
    "kinds": [
+    "ui",
     "script"
    ],
    "tags": [],
-   "file": "packages/speedometer-1.0.2.resteep",
-   "sha256": "74b5363ba4cc98770d71b81f52e23e2f9033c911a090d8bd94dc09689b4a73e9",
-   "size": 18315,
+   "file": "packages/speedometer-2.0.0.resteep",
+   "sha256": "7b7768cc0e9c9dacba12facc13fb9f01e33e29e8f6923921d763fff625b1ad8d",
+   "size": 21248,
    "icon": "icons/speedometer.png",
    "downloads": []
   },
